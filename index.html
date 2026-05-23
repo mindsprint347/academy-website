@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindSprint Academy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+overflow-x:hidden;
+background:#fff;
+}
+
+/* NAVBAR */
+
+header{
+background:white;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+}
+
+.logo{
+font-size:32px;
+font-weight:800;
+color:#e63946;
+}
+
+.logo span{
+color:#111827;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#222;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#e63946;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:0 8%;
+}
+
+.hero-content{
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+.left{
+max-width:650px;
+}
+
+.left h1{
+font-size:68px;
+line-height:1.1;
+margin-bottom:20px;
+font-weight:800;
+}
+
+.left p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#e63946;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.right img{
+width:420px;
+height:520px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+
+/* COMMON */
+
+section{
+scroll-margin-top:90px;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:20px;
+color:#111827;
+}
+
+.container{
+padding:80px 8%;
+}
+
+/* STATS */
+
+.stats{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:-50px;
+position:relative;
+z-index:5;
+}
+
+.stat-card{
+background:white;
+width:260px;
+padding:35px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.stat-card h2{
+font-size:40px;
+color:#e63946;
+}
+
+/* ABOUT */
+
+.about{
+background:#f7f7f7;
+text-align:center;
+}
+
+.about p{
+max-width:900px;
+margin:auto;
+line-height:1.9;
+color:#555;
+font-size:17px;
+}
+
+/* COURSES */
+
+.course-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.course{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.course:hover{
+transform:translateY(-5px);
+}
+
+.course h3{
+color:#e63946;
+margin-bottom:15px;
+}
+
+/* BENEFITS */
+
+.benefits{
+background:#f7f7f7;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact-box{
+max-width:700px;
+margin:auto;
+padding:40px;
+background:white;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.contact-box p{
+margin:15px 0;
+font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+background:#111827;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav ul{
+display:none;
+}
+
+.hero{
+height:auto;
+padding:60px 8%;
+}
+
+.hero-content{
+flex-direction:column;
+text-align:center;
+gap:40px;
+}
+
+.left h1{
+font-size:42px;
+}
+
+.left p{
+font-size:18px;
+}
+
+.right img{
+width:300px;
+height:380px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+Mind<span>Sprint</span>
+</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#benefits">Benefits</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="left">
+
+<h1>
+MASTER YOUR<br>
+COMMUNICATION<br>
+SKILLS
+</h1>
+
+<p>
+Public Speaking • Interview Skills • Personality Development • English Speaking
+</p>
+
+<a href="#courses" class="btn">
+Explore Courses
+</a>
+
+</div>
+
+<div class="right">
+
+<img src="student.jpg" alt="Student">
+
+</div>
+
+</div>
+
+</section>
+
+<div class="stats">
+
+<div class="stat-card">
+<h2>5000+</h2>
+<p>Students Trained</p>
+</div>
+
+<div class="stat-card">
+<h2>10+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat-card">
+<h2>95%</h2>
+<p>Success Rate</p>
+</div>
+
+</div>
+
+<section id="about" class="about container">
+
+<h2 class="section-title">
+About MindSprint Academy
+</h2>
+
+<p>
+MindSprint Academy is a premier training institute focused on developing
+communication skills, confidence, leadership abilities and professional
+personality. We help students, job seekers and professionals become effective
+communicators through practical learning methods, interactive activities and
+real-world exercises.
+<br><br>
+Our mission is to empower individuals with the skills needed to succeed in
+academics, interviews, public speaking, workplaces and everyday life.
+</p>
+
+</section>
+
+<section id="courses" class="container">
+
+<h2 class="section-title">
+Our Courses
+</h2>
+
+<div class="course-grid">
+
+<div class="course">
+<h3>Communication Skills</h3>
+<p>
+Learn verbal and non-verbal communication, listening skills and effective conversations.
+</p>
+</div>
+
+<div class="course">
+<h3>Public Speaking</h3>
+<p>
+Build confidence and overcome stage fear with practical speaking sessions.
+</p>
+</div>
+
+<div class="course">
+<h3>Interview Preparation</h3>
+<p>
+Master HR interviews, GD rounds and professional communication.
+</p>
+</div>
+
+<div class="course">
+<h3>English Speaking</h3>
+<p>
+Improve fluency, pronunciation and confidence in spoken English.
+</p>
+</div>
+
+<div class="course">
+<h3>Personality Development</h3>
+<p>
+Develop confidence, body language and a positive personality.
+</p>
+</div>
+
+<div class="course">
+<h3>Leadership Skills</h3>
+<p>
+Enhance teamwork, leadership and decision-making abilities.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="benefits" class="benefits container">
+
+<h2 class="section-title">
+Why Choose MindSprint Academy?
+</h2>
+
+<div class="course-grid">
+
+<div class="course">
+<h3>Expert Trainers</h3>
+<p>
+Learn from experienced communication and personality development coaches.
+</p>
+</div>
+
+<div class="course">
+<h3>Practical Learning</h3>
+<p>
+Interactive sessions, role plays and real-world communication exercises.
+</p>
+</div>
+
+<div class="course">
+<h3>Small Batches</h3>
+<p>
+Individual attention and personalized feedback for every learner.
+</p>
+</div>
+
+<div class="course">
+<h3>Career Growth</h3>
+<p>
+Boost confidence for interviews, presentations and workplace success.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact container">
+
+<h2 class="section-title">
+Contact Us
+</h2>
+
+<div class="contact-box">
+
+<p>📍 MindSprint Academy, Mumbai, Maharashtra</p>
+
+<p>📞 +91 98765 43210</p>
+
+<p>✉ info@mindsprintacademy.com</p>
+
+<p>🕒 Mon - Sat : 9:00 AM - 7:00 PM</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 MindSprint Academy. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
